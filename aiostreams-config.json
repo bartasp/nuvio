@@ -1,0 +1,915 @@
+{
+  "trusted": false,
+  "addonName": "AIOStreams|PL",
+  "appliedTemplates": [
+    {
+      "id": "builtin.debrid-starter",
+      "version": "1.0.1"
+    },
+    {
+      "id": "aiostreams|pl-2026-03-18.18-15-11-mc073nn",
+      "version": "2.1.1",
+      "url": "https://tinyurl.com/stremiopl211"
+    }
+  ],
+  "excludedResolutions": [
+    "240p",
+    "360p",
+    "144p"
+  ],
+  "includedResolutions": [],
+  "requiredResolutions": [],
+  "preferredResolutions": [
+    "2160p",
+    "1440p",
+    "1080p",
+    "720p",
+    "576p",
+    "480p",
+    "360p",
+    "240p",
+    "144p",
+    "Unknown"
+  ],
+  "excludedQualities": [
+    "CAM",
+    "SCR",
+    "TS",
+    "TC"
+  ],
+  "includedQualities": [],
+  "requiredQualities": [],
+  "preferredQualities": [
+    "BluRay REMUX",
+    "BluRay",
+    "WEB-DL",
+    "WEBRip",
+    "HDRip",
+    "HC HD-Rip",
+    "DVDRip",
+    "HDTV",
+    "CAM",
+    "TS",
+    "TC",
+    "SCR",
+    "Unknown"
+  ],
+  "excludedLanguages": [],
+  "includedLanguages": [],
+  "requiredLanguages": [],
+  "preferredLanguages": [
+    "Polish",
+    "English"
+  ],
+  "excludedSubtitles": [],
+  "includedSubtitles": [],
+  "requiredSubtitles": [],
+  "preferredSubtitles": [
+    "Polish",
+    "English"
+  ],
+  "excludedVisualTags": [
+    "3D",
+    "H-OU",
+    "H-SBS"
+  ],
+  "includedVisualTags": [],
+  "requiredVisualTags": [],
+  "preferredVisualTags": [],
+  "excludedAudioTags": [
+    "DTS:X",
+    "DTS-HD MA",
+    "DTS-HD",
+    "DTS-ES",
+    "DTS"
+  ],
+  "includedAudioTags": [],
+  "requiredAudioTags": [],
+  "preferredAudioTags": [],
+  "excludedAudioChannels": [],
+  "includedAudioChannels": [],
+  "requiredAudioChannels": [],
+  "preferredAudioChannels": [],
+  "excludedStreamTypes": [
+    "p2p"
+  ],
+  "includedStreamTypes": [],
+  "requiredStreamTypes": [],
+  "preferredStreamTypes": [],
+  "excludedEncodes": [],
+  "includedEncodes": [],
+  "requiredEncodes": [],
+  "preferredEncodes": [],
+  "syncedPreferredRegexUrls": [
+    "https://raw.githubusercontent.com/tomfle18/regex-pol/refs/heads/main/regex_pol_v1.json"
+  ],
+  "syncedIncludedRegexUrls": [],
+  "syncedRequiredRegexUrls": [],
+  "syncedRankedRegexUrls": [],
+  "excludedKeywords": [
+    "trailer",
+    "screener",
+    "telesynch",
+    "telesync",
+    "wbscr"
+  ],
+  "seederRangeTypes": [],
+  "ageRangeTypes": [
+    "usenet"
+  ],
+  "digitalReleaseFilter": {
+    "enabled": false,
+    "tolerance": 0,
+    "requestTypes": [],
+    "addons": []
+  },
+  "enableSeadex": true,
+  "excludeCachedFromAddons": [],
+  "excludeCachedFromServices": [],
+  "excludeCachedFromStreamTypes": [],
+  "excludeUncached": false,
+  "excludeUncachedFromAddons": [],
+  "excludeUncachedFromServices": [],
+  "excludeUncachedFromStreamTypes": [],
+  "excludedStreamExpressions": [],
+  "preferredStreamExpressions": [
+    {
+      "expression": "merge(regexMatched(streams),language(streams, 'Polish'),subtitle(streams, 'Polish'),library(streams),indexer(streams, 'BestTorrents', 'Ext, Polskietorrenty', 'PolskieTorrenty', 'HellTorrents', '.pl'))",
+      "enabled": true
+    }
+  ],
+  "includedStreamExpressions": [
+    {
+      "expression": "passthrough(addon(streams, 'SeaDex'), 'title','year')",
+      "enabled": true
+    }
+  ],
+  "regexOverrides": [],
+  "dynamicAddonFetching": {
+    "enabled": false,
+    "condition": "totalTimeTaken > 7000"
+  },
+  "groups": {
+    "enabled": false
+  },
+  "sortCriteria": {
+    "global": [
+      {
+        "key": "streamExpressionMatched",
+        "direction": "desc"
+      },
+      {
+        "key": "language",
+        "direction": "desc"
+      },
+      {
+        "key": "cached",
+        "direction": "desc"
+      },
+      {
+        "key": "resolution",
+        "direction": "desc"
+      },
+      {
+        "key": "size",
+        "direction": "desc"
+      }
+    ],
+    "movies": [],
+    "series": [],
+    "anime": [
+      {
+        "key": "streamExpressionMatched",
+        "direction": "desc"
+      },
+      {
+        "key": "seadex",
+        "direction": "desc"
+      },
+      {
+        "key": "cached",
+        "direction": "desc"
+      },
+      {
+        "key": "resolution",
+        "direction": "desc"
+      },
+      {
+        "key": "size",
+        "direction": "desc"
+      }
+    ],
+    "cached": [],
+    "uncached": [],
+    "cachedMovies": [],
+    "uncachedMovies": [],
+    "cachedSeries": [],
+    "uncachedSeries": [],
+    "cachedAnime": [],
+    "uncachedAnime": []
+  },
+  "posterService": "none",
+  "formatter": {
+    "id": "custom",
+    "definitions": {
+      "custom": {
+        "name": "{service.cached::istrue[\"⚡\"||\"\"]}{service.cached::isfalse[\"⬇️\"||\"\"]}{service.shortName::exists[\"{service.shortName} \"||\"\"]}{stream.regexMatched::exists::or::stream.languages::~Polish::or::stream.subtitles::~Polish[\"🇵🇱 \"||\"\"]}{stream.resolution::exists[\"{stream.resolution::replace('2160p', '4K')}\"||\"\"]}{stream.library::istrue[\" ☁️\"||\"\"]}",
+        "description": "{stream.filename::exists[\"{stream.filename}\"||\"\"]}\n{stream.languages::exists[\"🗣️ {stream.languageEmojis::join(' ')}   \"||\"\"]}{stream.uSubtitles::exists[\"✏️ {stream.uSubtitleEmojis::join(' ')}\"||\"\"]}\n{stream.quality::~REMUX[\"📀 Remux\"||\"\"]}{stream.quality::=BluRay[\"💿 BluRay\"||\"\"]}{stream.quality::~DL[\"🖥️ WEB-DL\"||\"\"]}{stream.quality::=WEBRIP[\"🖥️ WEBRip\"||\"\"]}{stream.quality::=HDRip[\"💻 HDRip\"||\"\"]}{stream.quality::~HC[\"💻 HC\"||\"\"]}{stream.quality::=DVDRip[\"💽 DVDRip\"||\"\"]}{stream.quality::=HDTV[\"📺 HDTV\"||\"\"]}{stream.quality::exists[\" · \"||\"\"]}{stream.encode::exists[\"🎞️ {stream.encode} · \"||\"\"]}{stream.visualTags::exists[\"✨ {stream.visualTags::join(' ')} · \"||\"\"]}{stream.audioTags::exists::or::stream.audioChannels::exists[\"🎧 \"||\"\"]}{stream.audioTags::exists[\"{stream.audioTags::join(' ')} \"||\"\"]}{stream.audioChannels::exists[\"{stream.audioChannels::join('/')} \"||\"\"]}{stream.audioTags::exists::or::stream.audioChannels::exists[\"· \"||\"\"]}{service.cached::isfalse::and::stream.seeders::>0[\"🌱 {stream.seeders} · \"||\"\"]}🔌 {addon.name}\n{stream.message::exists[\"ℹ️ {stream.message}\"||\"\"]}"
+      }
+    }
+  },
+  "proxy": {
+    "id": "mediaflow",
+    "proxiedAddons": [],
+    "proxiedServices": []
+  },
+  "hideErrors": false,
+  "hideErrorsForResources": [
+    "subtitles",
+    "catalog",
+    "meta",
+    "addon_catalog"
+  ],
+  "statistics": {
+    "enabled": true,
+    "statsToShow": [
+      "addon",
+      "filter",
+      "timing"
+    ]
+  },
+  "yearMatching": {
+    "enabled": true,
+    "strict": false,
+    "useInitialAirDate": false,
+    "requestTypes": [],
+    "addons": []
+  },
+  "titleMatching": {
+    "mode": "exact",
+    "similarityThreshold": 0.9,
+    "enabled": true,
+    "requestTypes": [],
+    "addons": [
+      "534",
+      "137",
+      "3cf",
+      "60b",
+      "de1"
+    ]
+  },
+  "seasonEpisodeMatching": {
+    "enabled": false,
+    "requestTypes": [
+      "series",
+      "anime",
+      "tv",
+      "channel"
+    ],
+    "addons": []
+  },
+  "deduplicator": {
+    "enabled": true,
+    "excludeAddons": [],
+    "multiGroupBehaviour": "aggressive",
+    "keys": [
+      "infoHash"
+    ],
+    "cached": "single_result",
+    "uncached": "single_result",
+    "p2p": "single_result",
+    "libraryBehaviour": "prefer"
+  },
+  "autoPlay": {
+    "enabled": false,
+    "attributes": [
+      "service",
+      "proxied",
+      "resolution",
+      "quality",
+      "encode",
+      "audioTags",
+      "visualTags",
+      "languages",
+      "releaseGroup"
+    ]
+  },
+  "precacheNextEpisode": false,
+  "precacheSelector": "count(cached(streams)) == 0 ? uncached(streams) : []",
+  "precacheSingleStream": true,
+  "services": [
+    {
+      "id": "torbox",
+      "enabled": true,
+      "credentials": {}
+    },
+    {
+      "id": "realdebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "alldebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "premiumize",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "debridlink",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "stremio_nntp",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "nzbdav",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "altmount",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "offcloud",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "putio",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "easynews",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "easydebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "debrider",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "pikpak",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "seedr",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "stremthru_newz",
+      "enabled": false,
+      "credentials": {}
+    }
+  ],
+  "presets": [
+    {
+      "type": "torrentio",
+      "instanceId": "80c",
+      "enabled": true,
+      "options": {
+        "name": "BestTorrents",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "providers": [
+          "besttorrents"
+        ],
+        "useMultipleInstances": true,
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "seadex",
+      "instanceId": "60b",
+      "enabled": true,
+      "options": {
+        "name": "SeaDex",
+        "timeout": 15000,
+        "mediaTypes": [
+          "anime"
+        ]
+      }
+    },
+    {
+      "type": "torbox-search",
+      "instanceId": "c83",
+      "enabled": false,
+      "options": {
+        "name": "TB Search",
+        "timeout": 15000,
+        "sources": [
+          "torrent"
+        ],
+        "mediaTypes": [],
+        "userSearchEngines": false,
+        "onlyShowUserSearchResults": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "torrentio",
+      "instanceId": "83d",
+      "enabled": true,
+      "options": {
+        "name": "Torrentio",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "providers": [
+          "rutracker",
+          "anidex",
+          "tokyotosho",
+          "nyaasi",
+          "horriblesubs",
+          "magnetdl",
+          "torrentgalaxy",
+          "kickasstorrents",
+          "thepiratebay",
+          "1337x",
+          "rarbg",
+          "eztv",
+          "yts"
+        ],
+        "mediaTypes": [],
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "meteor",
+      "instanceId": "994",
+      "enabled": true,
+      "options": {
+        "name": "Meteor",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "includeP2P": false,
+        "removeTrash": true,
+        "useMultipleInstances": true,
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "stremthruStore",
+      "instanceId": "681",
+      "enabled": true,
+      "options": {
+        "name": "ST Store",
+        "timeout": 15000,
+        "resources": [
+          "catalog",
+          "meta",
+          "stream"
+        ],
+        "mediaTypes": [],
+        "hideStreams": false,
+        "webDl": true,
+        "usenet": false
+      }
+    },
+    {
+      "type": "library",
+      "instanceId": "f64",
+      "enabled": true,
+      "options": {
+        "name": "Library",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "mediaTypes": [],
+        "sources": [
+          "torrent"
+        ],
+        "showRefreshActions": [
+          "stream"
+        ],
+        "skipProcessing": false,
+        "hideStreams": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "comet",
+      "instanceId": "c9f",
+      "enabled": false,
+      "options": {
+        "name": "Comet|Goldy",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "includeP2P": false,
+        "removeTrash": true,
+        "mediaTypes": [],
+        "url": "https://comet.feels.legal/"
+      }
+    },
+    {
+      "type": "comet",
+      "instanceId": "7df",
+      "enabled": false,
+      "options": {
+        "name": "Comet|Kuu",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://comet.stremio.ru",
+        "includeP2P": false,
+        "removeTrash": true,
+        "scrapeDebridAccountTorrents": false,
+        "useMultipleInstances": false,
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "comet",
+      "instanceId": "e3d",
+      "enabled": true,
+      "options": {
+        "name": "Comet|Midnight",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "includeP2P": false,
+        "removeTrash": true,
+        "scrapeDebridAccountTorrents": false,
+        "useMultipleInstances": false,
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "mediafusion",
+      "instanceId": "eec",
+      "enabled": false,
+      "options": {
+        "name": "MF|Midnight",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "useCachedResultsOnly": true,
+        "enableWatchlistCatalogs": false,
+        "downloadViaBrowser": false,
+        "contributorStreams": false,
+        "certificationLevelsFilter": [],
+        "nudityFilter": [],
+        "mediaTypes": [],
+        "url": "https://mediafusionfortheweebs.midnightignite.me"
+      }
+    },
+    {
+      "type": "stremthruTorz",
+      "instanceId": "29d",
+      "enabled": true,
+      "options": {
+        "name": "ST Torz|Yeb",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "mediaTypes": [],
+        "includeP2P": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "stremthruTorz",
+      "instanceId": "09c",
+      "enabled": false,
+      "options": {
+        "name": "ST Torz|Munif",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://stremthru.13377001.xyz/stremio/torz/",
+        "mediaTypes": [],
+        "includeP2P": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "stremthruTorz",
+      "instanceId": "0be",
+      "enabled": false,
+      "options": {
+        "name": "ST Torz|ATBP",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://stremthru.atbphosting.com/stremio/torz/",
+        "mediaTypes": [],
+        "includeP2P": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "stremthruTorz",
+      "instanceId": "73f",
+      "enabled": true,
+      "options": {
+        "name": "ST Torz|Midnight",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://stremthrufortheweebs.midnightignite.me/stremio/torz/",
+        "mediaTypes": [],
+        "includeP2P": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "stremthruTorz",
+      "instanceId": "79a",
+      "enabled": false,
+      "options": {
+        "name": "ST Torz|Kuu",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://stremthru.stremio.ru/stremio/torz/",
+        "mediaTypes": [],
+        "includeP2P": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "zilean",
+      "instanceId": "a32",
+      "enabled": true,
+      "options": {
+        "name": "Zilean",
+        "timeout": 15000,
+        "mediaTypes": [],
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "sootio",
+      "instanceId": "78e",
+      "enabled": false,
+      "options": {
+        "name": "Sootio",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "httpProviders": [],
+        "mediaTypes": [],
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "bitmagnet",
+      "instanceId": "cc6",
+      "enabled": false,
+      "options": {
+        "name": "Bitmagnet",
+        "timeout": 15000,
+        "mediaTypes": [],
+        "useMultipleInstances": true,
+        "paginate": true
+      }
+    },
+    {
+      "type": "peerflix",
+      "instanceId": "5b3",
+      "enabled": false,
+      "options": {
+        "name": "Peerflix",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "mediaTypes": [],
+        "useMultipleInstances": true,
+        "showTorrentLinks": false
+      }
+    },
+    {
+      "type": "torrents-db",
+      "instanceId": "549",
+      "enabled": true,
+      "options": {
+        "name": "TorrentsDB",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "mediaTypes": [],
+        "providers": [
+          "yts",
+          "1337x",
+          "torrentcsv",
+          "nyaa",
+          "limetorrent",
+          "rargb",
+          "knaben",
+          "thepiratebay",
+          "kickasstorrents",
+          "animetosho",
+          "extremlymtorrents",
+          "tokyotosho",
+          "rutracker",
+          "manual"
+        ],
+        "includeP2P": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "knaben",
+      "instanceId": "534",
+      "enabled": true,
+      "options": {
+        "name": "Knaben",
+        "timeout": 15000,
+        "mediaTypes": [],
+        "useMultipleInstances": false
+      }
+    },
+    {
+      "type": "animetosho",
+      "instanceId": "137",
+      "enabled": false,
+      "options": {
+        "name": "AnimeTosho",
+        "timeout": 15000,
+        "mediaTypes": [
+          "anime"
+        ],
+        "useMultipleInstances": false
+      }
+    },
+    {
+      "type": "comet",
+      "instanceId": "684",
+      "enabled": false,
+      "options": {
+        "name": "Comet|EH",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://comet.elfhosted.com",
+        "includeP2P": false,
+        "removeTrash": true,
+        "scrapeDebridAccountTorrents": false,
+        "useMultipleInstances": false,
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "stremthruTorz",
+      "instanceId": "67c",
+      "enabled": false,
+      "options": {
+        "name": "ST Torz|EH",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://stremthru.elfhosted.com/stremio/torz/",
+        "mediaTypes": [],
+        "includeP2P": false,
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "mediafusion",
+      "instanceId": "d6e",
+      "enabled": false,
+      "options": {
+        "name": "MF|EH",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://mediafusion.elfhosted.com",
+        "useCachedResultsOnly": true,
+        "enableWatchlistCatalogs": false,
+        "downloadViaBrowser": false,
+        "contributorStreams": false,
+        "certificationLevelsFilter": [],
+        "nudityFilter": [],
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "mediafusion",
+      "instanceId": "0b2",
+      "enabled": false,
+      "options": {
+        "name": "MediaFusion|Kuu",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://mediafusion.stremio.ru",
+        "useCachedResultsOnly": true,
+        "enableWatchlistCatalogs": false,
+        "downloadViaBrowser": false,
+        "contributorStreams": false,
+        "certificationLevelsFilter": [],
+        "nudityFilter": [],
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "eztv",
+      "instanceId": "3cf",
+      "enabled": false,
+      "options": {
+        "name": "EZTV",
+        "timeout": 15000,
+        "mediaTypes": [
+          "series"
+        ]
+      }
+    },
+    {
+      "type": "neko-bt",
+      "instanceId": "de1",
+      "enabled": false,
+      "options": {
+        "name": "nekoBT",
+        "timeout": 15000,
+        "mediaTypes": [],
+        "useMultipleInstances": true
+      }
+    },
+    {
+      "type": "torbox",
+      "instanceId": "7d1",
+      "enabled": false,
+      "options": {
+        "name": "TorBox",
+        "timeout": 15000,
+        "resources": [
+          "stream",
+          "catalog",
+          "meta"
+        ],
+        "mediaTypes": []
+      }
+    }
+  ],
+  "catalogModifications": [
+    {
+      "id": "681791b.st:store:tb",
+      "type": "other",
+      "name": "Store TB",
+      "shuffle": false,
+      "enabled": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": true,
+      "addonName": "ST Store"
+    },
+    {
+      "id": "681791b.st:store:tb-webdl",
+      "type": "other",
+      "name": "Store TB-WEBDL",
+      "shuffle": false,
+      "enabled": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": true,
+      "addonName": "ST Store"
+    }
+  ],
+  "cacheAndPlay": {
+    "enabled": true,
+    "streamTypes": [
+      "usenet"
+    ]
+  },
+  "checkOwned": true
+}
