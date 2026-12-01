@@ -53,10 +53,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/netflix.gif",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/netflix.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/netflix.webp",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/netflix.webp",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/netflix.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/netflix.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -94,7 +94,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/netflix.webp"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/netflix.webp"
       },
       {
         "id": "collections.streaming.disney-plus",
@@ -146,10 +146,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/disney-plus.gif",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/disney-plus.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/disney-plus.webp",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/disney-plus.webp",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/disney-plus.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/disney-plus.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -187,7 +187,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/disney-plus.webp"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/disney-plus.webp"
       },
       {
         "id": "collections.streaming.apple-tv",
@@ -239,10 +239,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/apple-tv.gif",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/apple-tv.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/apple-tv.webp",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/apple-tv.webp",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/apple-tv.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/apple-tv.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -280,7 +280,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/apple-tv.webp"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/apple-tv.webp"
       },
       {
         "id": "collections.streaming.hbo-max",
@@ -332,10 +332,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/hbo-max.gif",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/hbo-max.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/hbo-max.webp",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/hbo-max.webp",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/hbo-max.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/hbo-max.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -373,7 +373,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/hbo-max.webp"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/hbo-max.webp"
       },
       {
         "id": "collections.streaming.prime-video",
@@ -425,10 +425,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/prime-video.gif",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/prime-video.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/prime-video.webp",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/prime-video.webp",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/prime-video.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/prime-video.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -466,7 +466,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/prime-video.webp"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/prime-video.webp"
       },
       {
         "id": "folder-837da54d",
@@ -504,10 +504,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/focused/skyshowtime.gif?raw=true",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/skyshowtime.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/title/sky-showtime.png?raw=true",
-        "coverImageUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/cover/sky-showtime.png?raw=true",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/skyshowtime.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/skyshowtime.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -571,10 +571,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/curiosity-stream.gif",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/curiosity-stream.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/curiosity-stream.webp",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/curiosity-stream.webp",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/curiosity-stream.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/curiosity-stream.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -602,7 +602,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/curiosity-stream.webp"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/curiosity-stream.webp"
       },
       {
         "id": "collections.streaming.crunchyroll",
@@ -640,10 +640,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/crunchyroll.gif",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/crunchyroll.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/crunchyroll.webp",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/crunchyroll.webp",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/crunchyroll.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/crunchyroll.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -669,7 +669,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/crunchyroll.webp"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/crunchyroll.webp"
       },
       {
         "id": "folder-cfac1783",
@@ -707,10 +707,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/focused/canal.gif?raw=true",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/canal-plus.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/title/canal-plus.png?raw=true",
-        "coverImageUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/title/canal-plus.png?raw=true",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/canal-plus.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/canal-plus.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -736,7 +736,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/backdrop/can.webp?raw=true"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/canal-plus.webp"
       },
       {
         "id": "folder-8bbea72f",
@@ -774,10 +774,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/genres/focused/PL.gif?raw=true",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/polska.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/title/polska.webp?raw=true",
-        "coverImageUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/genres/cover/PL.png?raw=true",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/polska.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/polska.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -805,7 +805,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/backdrop/pol.webp?raw=true"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/polska.webp"
       },
       {
         "id": "folder-39536732",
@@ -845,7 +845,7 @@
         "coverEmoji": "",
         "focusGifUrl": "https://s13.gifyu.com/images/bqmwe.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/title/cdaW.png?raw=true",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/cda.webp",
         "coverImageUrl": "https://www.tvpolsat.info/wp-content/uploads/2023/07/cdatv-1.png",
         "catalogSources": [
           {
@@ -912,10 +912,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/focused/player.gif?raw=true",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/player.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/title/playerlog1.png?raw=true",
-        "coverImageUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/title/player.png?raw=true",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/player.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/player.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -967,10 +967,10 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
-        "focusGifUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/focused/kidsnf.gif?raw=true",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/focused-opt/netflix-kids.gif",
         "heroVideoUrl": "",
-        "titleLogoUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/title/Kids-white.png?raw=true",
-        "coverImageUrl": "https://github.com/Finczyk/stremio-perfect-setup_PL/blob/main/collections/streaming/cover/netflix-kids.jpg?raw=true",
+        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/title-webp/netflix-kids.webp",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/cover-webp/netflix-kids.webp",
         "catalogSources": [
           {
             "type": "movie",
@@ -984,7 +984,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/genres/10762-kids/backdrops/t2_flat_4k.jpg?raw=true"
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/bartasp/nuvio@main/collections/streaming/backdrop-webp/netflix-kids.webp"
       }
     ],
     "pinToTop": true,
